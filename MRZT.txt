@@ -15,17 +15,16 @@ Type [cmds] to see all of the available commands.
 <span id="a">\\Root\ATL-srg\_MRZT721010_&gt;</span><!-- A Wttx Vwvpz Rwjgpb Kwm --><span id="b">view Info.txt</span>
 Receiving submitted information...
 <span style="color: transparent">“So I just made a choice. I would let the fear in, let it take over, let it do it’s thing. But only for five seconds. That’s all I was going to give it.”</span>
-Hello, I'm Mohammadreza, but you can call me MRZT (I'd actually prefer to call me this). An average person on the internet who hangs out with friends on <span id="c" onclick="copyToClipboard('_MRZT721010_#7210')">Discord</span> and enjoys playing video games and programming.
-I love traveling and going to nature whenever getting a chance!
+Hello, I'm Mohammadreza, but you can call me MRZT (I'd actually prefer to call me this). An avid tech enthusiast who thrives on meaningful interactions with friends on <span id="c" onclick="copyToClipboard('_MRZT721010_#7210')">Discord</span>, mastering the art of programming, and seizing every opportunity to travel and immerse myself in the beauty of nature.
 Contributing to community projects is my passion. I'll be happy if you come to <span id="c"><a href="https://github.com/mrzt721010" target="_blank">my GitHub profile</a></span> and check my Organizations!
 Want to know me more? Then let us be friends!
 &nbsp;
 <span id="a">\\Root\ATL-srg\_MRZT721010_&gt;</span><span id="b"><!-- https://cdn.discordapp.com/attachments/476322512129622016/950712219581169674/Mazmaz-1.mp4 | Also, if you've ever wondered what my avatar does refer to, it's Benjamin Linus from Lost series -->view prof.json</span>
 {
     UE4/5: "<span id="c">Game Designer | Character Artist | Gameplay Engineer</span>",
-    Adobe illustrator: "<span id="c">Graphic Designer</span>",
-    C++: "<span id="c">Professional Developer</span>",
+    C++/C#: "<span id="c">Professional Developer</span>",
     Java: "<span id="c">Junior Developer</span>"
+    Python (h8 it): "<span id="c">Junior Developer</span>"
 }
 &nbsp;
 <span id="a">\\Root\ATL-srg\_MRZT721010_&gt;</span><span id="b"><!-- https://cdn.discordapp.com/attachments/950628322067480606/954039601725599844/connection_terminated_reza.mp4 | Btw, I change my profile banner each season -->view links.json</span>
