@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  background: #0a0c09;
+  background: #000;
   color: #e2e8de;
   font: 14px/1.65 Courier, monospace;
 }
@@ -11,9 +11,9 @@ body { margin: 0; }
   box-sizing: border-box;
   width: min(52rem, calc(100% - 2rem));
   margin: clamp(1rem, 5vw, 3.5rem) auto;
-  border: 1px solid #384035;
+  border: 1px solid #292929;
   border-radius: 8px;
-  background: #0f120f;
+  background: #070707;
 }
 
 .terminal-bar {
@@ -22,7 +22,7 @@ body { margin: 0; }
   align-items: center;
   gap: .75rem;
   padding: .65rem clamp(.8rem, 3vw, 1.5rem);
-  border-bottom: 1px solid #384035;
+  border-bottom: 1px solid #292929;
 }
 
 h1 {
