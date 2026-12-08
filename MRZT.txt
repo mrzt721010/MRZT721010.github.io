@@ -12,8 +12,8 @@ Login session was successful. <span class="welcome">Welcome, _MRZT721010_!</span
 <span class="prompt">\\Root\ATL-srg\_MRZT721010_&gt;</span><!-- A Wttx Vwvpz Rwjgpb Kwm --><span class="command">view Info.txt</span>
 Receiving submitted information...
 <span class="easter-egg">“So I just made a choice. I would let the fear in, let it take over, let it do it’s thing. But only for five seconds. That’s all I was going to give it.”</span>
-Hello, I'm Mohammadreza, but you can call me MRZT (I'd actually prefer to call me this). An avid tech enthusiast who thrives on meaningful interactions with friends on <a href="https://discord.com/users/963860286304055377">Discord</a>, mastering the art of programming, and seizing every opportunity to travel and immerse myself in the beauty of nature.
-Contributing to community projects is my passion. I'll be happy if you come to <span class="value"><a href="https://github.com/mrzt721010" target="_blank">my GitHub profile</a></span> and check my Organizations!
+Hello, I'm Mohammadreza, but you can call me MRZT (I'd actually prefer to call me this). An avid tech enthusiast who thrives on meaningful interactions with friends on <a href="https://discord.com/users/963860286304055377" target="_blank" rel="noopener">Discord</a>, mastering the art of programming, and seizing every opportunity to travel and immerse myself in the beauty of nature.
+Contributing to community projects is my passion. I'll be happy if you come to <span class="value"><a href="https://github.com/mrzt721010" target="_blank" rel="noopener">my GitHub profile</a></span> and check my Organizations!
 Want to know me more? Then let us be friends!
 &nbsp;
 <span class="prompt">\\Root\ATL-srg\_MRZT721010_&gt;</span><span class="command"><!-- https://cdn.discordapp.com/attachments/476322512129622016/950712219581169674/Mazmaz-1.mp4 | Also, if you've ever wondered what my avatar does refer to, it's Benjamin Linus from Lost series -->view prof.json</span>
@@ -26,7 +26,7 @@ Want to know me more? Then let us be friends!
 &nbsp;
 <span class="prompt">\\Root\ATL-srg\_MRZT721010_&gt;</span><span class="command"><!-- https://cdn.discordapp.com/attachments/950628322067480606/954039601725599844/connection_terminated_reza.mp4 | Btw, I change my profile banner each season -->view links.json</span>
 {
-    Discord: "<a class="discord-handle" href="https://discord.com/users/963860286304055377">_MRZT721010_</a>",
+    Discord: "<a class="discord-handle" href="https://discord.com/users/963860286304055377" target="_blank" rel="noopener">_MRZT721010_</a>",
     GitHub: "<span class="value">mrzt721010</span>",
     Email: "<span class="value">mrzt721010@yahoo.com</span>"
 }

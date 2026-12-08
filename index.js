@@ -3,7 +3,7 @@ const terminal = document.querySelector('#console');
 async function loadTranscript() {
   let transcript;
   try {
-    const response = await fetch('MRZT.txt?v=2');
+    const response = await fetch('MRZT.txt?v=3');
     if (!response.ok) throw new Error('Transcript unavailable');
     transcript = (await response.text()).trimEnd();
   } catch {
