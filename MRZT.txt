@@ -10,8 +10,7 @@ Enter Your Password: *********
 Login session was successful. <span class="welcome">Welcome, _MRZT721010_!</span>
 &nbsp;
 <span class="prompt">\\Root\ATL-srg\_MRZT721010_&gt;</span><!-- A Wttx Vwvpz Rwjgpb Kwm --><span class="command">view Info.txt</span>
-Receiving submitted information...
-<span class="easter-egg">“So I just made a choice. I would let the fear in, let it take over, let it do it’s thing. But only for five seconds. That’s all I was going to give it.”</span>
+Receiving submitted information...<!-- “So I just made a choice. I would let the fear in, let it take over, let it do it’s thing. But only for five seconds. That’s all I was going to give it.” -->
 Hello, I'm Mohammadreza, but you can call me MRZT (I'd actually prefer to call me this). An avid tech enthusiast who thrives on meaningful interactions with friends on <a href="https://discord.com/users/963860286304055377">Discord</a>, mastering the art of programming, and seizing every opportunity to travel and immerse myself in the beauty of nature.
 Contributing to community projects is my passion. I'll be happy if you come to <span class="value"><a href="https://github.com/mrzt721010" target="_blank">my GitHub profile</a></span> and check my Organizations!
 Want to know me more? Then let us be friends!
@@ -32,7 +31,6 @@ Want to know me more? Then let us be friends!
 }
 &nbsp;
 <span class="prompt">\\Root\ATL-srg\_MRZT721010_&gt;</span><span class="command">logout</span>
-<span class="easter-egg">You’ll understand soon enough that there are consequences to being chosen, because destiny, John, is a fickle bitch.</span>
-Successfully logged out! Hope you have a wonderful day on Lost!
+<!-- You’ll understand soon enough that there are consequences to being chosen, because destiny, John, is a fickle bitch. -->Successfully logged out! Hope you have a wonderful day on Lost!
 &nbsp;
 <span class="prompt">\\Root\ATL-srg&gt;&nbsp;</span>

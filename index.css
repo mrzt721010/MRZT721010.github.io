@@ -1,8 +1,8 @@
 :root {
   color-scheme: dark;
-  background: #10120f;
+  background: #0a0c09;
   color: #e2e8de;
-  font: 15px/1.65 ui-monospace, Consolas, monospace;
+  font: 14px/1.65 Courier, monospace;
 }
 
 body { margin: 0; }
@@ -13,7 +13,7 @@ body { margin: 0; }
   margin: clamp(1rem, 5vw, 3.5rem) auto;
   border: 1px solid #384035;
   border-radius: 8px;
-  background: #131713;
+  background: #0f120f;
 }
 
 .terminal-bar {
@@ -62,6 +62,3 @@ a:hover { color: #b6edf3; }
 .easter-egg { color: transparent; }
 .easter-egg::selection { color: #e2e8de; background: #394638; }
 
-@media (max-width: 480px) {
-  :root { font-size: 13px; }
-}
