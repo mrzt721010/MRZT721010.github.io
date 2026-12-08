@@ -26,7 +26,7 @@ Want to know me more? Then let us be friends!
 &nbsp;
 <span class="prompt">\\Root\ATL-srg\_MRZT721010_&gt;</span><span class="command"><!-- https://cdn.discordapp.com/attachments/950628322067480606/954039601725599844/connection_terminated_reza.mp4 | Btw, I change my profile banner each season -->view links.json</span>
 {
-    Discord: "<a href="https://discord.com/users/963860286304055377">MRZT721010</a>",
+    Discord: "<a class="discord-handle" href="https://discord.com/users/963860286304055377">_MRZT721010_</a>",
     GitHub: "<span class="value">mrzt721010</span>",
     Email: "<span class="value">mrzt721010@yahoo.com</span>"
 }

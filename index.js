@@ -1,10 +1,9 @@
 const terminal = document.querySelector('#console');
-const showAll = document.querySelector('#show-all');
 
 async function loadTranscript() {
   let transcript;
   try {
-    const response = await fetch('MRZT.txt');
+    const response = await fetch('MRZT.txt?v=2');
     if (!response.ok) throw new Error('Transcript unavailable');
     transcript = (await response.text()).trimEnd();
   } catch {
@@ -25,7 +24,7 @@ async function loadTranscript() {
   let budget = 0;
   let index = 0;
   let offset = 0;
-  showAll.hidden = false;
+
   const timer = setInterval(() => {
     budget += 4;
 
@@ -58,8 +57,7 @@ async function loadTranscript() {
 
   function stop() {
     clearInterval(timer);
-    showAll.hidden = true;
-    showAll.removeEventListener('click', finish);
+
     window.removeEventListener('keydown', skipOnEscape);
   }
 
@@ -72,7 +70,6 @@ async function loadTranscript() {
     if (event.key === 'Escape') finish();
   }
 
-  showAll.addEventListener('click', finish);
   window.addEventListener('keydown', skipOnEscape);
 }
 

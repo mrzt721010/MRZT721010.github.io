@@ -13,14 +13,10 @@ body { margin: 0; }
   margin: clamp(1rem, 5vw, 3.5rem) auto;
   border: 1px solid #292929;
   border-radius: 8px;
-  background: #070707;
+  background: #030303;
 }
 
 .terminal-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: .75rem;
   padding: .65rem clamp(.8rem, 3vw, 1.5rem);
   border-bottom: 1px solid #292929;
 }
@@ -32,19 +28,6 @@ h1 {
   font-weight: 600;
 }
 
-button {
-  background: transparent;
-  border: 1px solid #556251;
-  border-radius: 4px;
-  color: inherit;
-  font: inherit;
-  font-size: .8rem;
-  padding: .2em .6em;
-  cursor: pointer;
-}
-
-button:hover { background: #252e25; }
-
 #console {
   min-height: 6rem;
   padding: clamp(.8rem, 3vw, 1.5rem);
@@ -54,10 +37,11 @@ button:hover { background: #252e25; }
 
 a { color: #a2e3eb; text-underline-offset: .2em; }
 a:hover { color: #ccf4f8; }
-:focus-visible { outline: 2px solid #b9e6a3; outline-offset: 3px; }
+.discord-handle { text-decoration: none; }
+:focus-visible { outline: 2px solid #c7f7a8; outline-offset: 3px; }
 
-.prompt, .welcome { color: #b9e6a3; }
-.command { color: #f2c3a9; }
+.prompt, .welcome { color: #c7f7a8; }
+.command { color: #ffd399; }
 .value { color: #a2e3eb; }
 .easter-egg { color: transparent; }
 .easter-egg::selection { color: #f2f4ef; background: #394638; }
