@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   background: #000;
-  color: #e2e8de;
+  color: #f2f4ef;
   font: 14px/1.65 Courier, monospace;
 }
 
@@ -27,7 +27,7 @@ body { margin: 0; }
 
 h1 {
   margin: 0;
-  color: #aab8a7;
+  color: #c0cbbd;
   font-size: .85rem;
   font-weight: 600;
 }
@@ -52,13 +52,13 @@ button:hover { background: #252e25; }
   overflow-wrap: anywhere;
 }
 
-a { color: #8dd4dc; text-underline-offset: .2em; }
-a:hover { color: #b6edf3; }
-:focus-visible { outline: 2px solid #a9d695; outline-offset: 3px; }
+a { color: #a2e3eb; text-underline-offset: .2em; }
+a:hover { color: #ccf4f8; }
+:focus-visible { outline: 2px solid #b9e6a3; outline-offset: 3px; }
 
-.prompt, .welcome { color: #a9d695; }
-.command { color: #e7b598; }
-.value { color: #8dd4dc; }
+.prompt, .welcome { color: #b9e6a3; }
+.command { color: #f2c3a9; }
+.value { color: #a2e3eb; }
 .easter-egg { color: transparent; }
-.easter-egg::selection { color: #e2e8de; background: #394638; }
+.easter-egg::selection { color: #f2f4ef; background: #394638; }
 
